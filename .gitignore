@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Uploaded visitor photos (keep the folder and its safety files only)
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

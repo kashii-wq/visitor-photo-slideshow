@@ -1,0 +1,7 @@
+# Block browser access to .env and other hidden files (XAMPP/Apache)
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+# Never list folder contents
+Options -Indexes
